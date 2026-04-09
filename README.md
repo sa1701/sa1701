@@ -14,6 +14,8 @@ I build AI-powered tools and full-stack web apps. Currently looking for a **soft
 | **TaskFlow** — Full-stack kanban task manager | Next.js 16 · Supabase · Prisma · NextAuth · Tailwind | [Code](https://github.com/sa1701/taskflow) · [Live](https://taskflow-one-red.vercel.app) |
 | **Command Center** — 16-widget productivity dashboard with Notion sync | Next.js 14 · TypeScript · Zustand · Notion API | [Code](https://github.com/sa1701/command-center) · [Live](https://dashboard-omega-ivory-98.vercel.app) |
 | **Local AI Text Summariser** — Private, offline text summarisation | Python · Streamlit · Ollama · Mistral | [Code](https://github.com/sa1701/text-summarizer-) |
+| **ai-commit** — AI-generated git commit messages from staged diffs | Python · Click · Ollama · Git | [Code](https://github.com/sa1701/ai-commit) |
+| **Big Data ML** — Decision tree from scratch + ensemble on UCI datasets | Python · scikit-learn · pandas · NumPy | [Code](https://github.com/sa1701/big-data-ml) |
 
 ---
 
