@@ -43,5 +43,5 @@ Recent subjects: Generative AI (79 D) · Python Programming (78 D) · Cyber Secu
 ## 📬 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-seif--arafa-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/seif-arafa)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366f1?style=flat&logo=vercel)](https://portfolio-delta-blush-95.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366f1?style=flat&logo=vercel)](https://seifali.dev)
 [![Email](https://img.shields.io/badge/Email-seifarafa@hotmail.com-D44638?style=flat&logo=gmail)](mailto:seifarafa@hotmail.com)
